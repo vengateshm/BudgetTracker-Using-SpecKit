@@ -2,6 +2,7 @@ package com.example.budgetplanner.app;
 
 import com.example.budgetplanner.MainActivity_GeneratedInjector;
 import com.example.budgetplanner.di.AppModule;
+import com.example.budgetplanner.di.DatabaseModule;
 import dagger.Binds;
 import dagger.Component;
 import dagger.Module;
@@ -130,6 +131,7 @@ public final class BudgetPlannerApplication_HiltComponents {
           ApplicationContextModule.class,
           ActivityRetainedCBuilderModule.class,
           ServiceCBuilderModule.class,
+          DatabaseModule.class,
           HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule.class
       }
   )
