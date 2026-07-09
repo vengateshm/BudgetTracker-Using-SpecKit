@@ -22,6 +22,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
@@ -45,7 +47,12 @@ fun TransactionsScreen(
     ) {
         Text(text = "Transactions", style = MaterialTheme.typography.headlineMedium)
 
-        Button(onClick = { showDialog = true }, modifier = Modifier.fillMaxWidth()) {
+        Button(
+            onClick = { showDialog = true },
+            modifier = Modifier
+                .fillMaxWidth()
+                .semantics { contentDescription = "Add a transaction" }
+        ) {
             Text("Add Transaction")
         }
 
@@ -83,7 +90,12 @@ fun TransactionsScreen(
             }
         }
 
-        OutlinedButton(onClick = { navController.navigate(Screen.Reports.route) }) {
+        OutlinedButton(
+            onClick = { navController.navigate(Screen.Reports.route) },
+            modifier = Modifier
+                .fillMaxWidth()
+                .semantics { contentDescription = "View reports" }
+        ) {
             Text("View Reports")
         }
     }
