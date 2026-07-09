@@ -25,6 +25,7 @@ import androidx.navigation.NavController
 import com.example.budgetplanner.domain.util.CurrencyFormatter
 import com.example.budgetplanner.ui.navigation.Screen
 import com.example.budgetplanner.ui.viewmodel.ReportsViewModel
+import com.example.budgetplanner.ui.viewmodel.SettingsViewModel
 
 @Composable
 fun ReportsScreen(
@@ -32,6 +33,9 @@ fun ReportsScreen(
     viewModel: ReportsViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsState()
+    val settingsViewModel: SettingsViewModel = hiltViewModel()
+    val settingsState by settingsViewModel.uiState.collectAsState()
+    val currencyCode = settingsState.currencyCode.takeIf { it.isNotBlank() } ?: "USD"
 
     Column(
         modifier = Modifier
@@ -49,7 +53,7 @@ fun ReportsScreen(
                     Card(modifier = Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(16.dp)) {
                             Text("Monthly Income", style = MaterialTheme.typography.titleMedium)
-                            Text(CurrencyFormatter.format(state.incomeTotal, "USD"))
+                            Text(CurrencyFormatter.format(state.incomeTotal, currencyCode))
                         }
                     }
                 }
@@ -57,7 +61,7 @@ fun ReportsScreen(
                     Card(modifier = Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(16.dp)) {
                             Text("Monthly Expense", style = MaterialTheme.typography.titleMedium)
-                            Text(CurrencyFormatter.format(state.expenseTotal, "USD"))
+                            Text(CurrencyFormatter.format(state.expenseTotal, currencyCode))
                         }
                     }
                 }
@@ -65,7 +69,7 @@ fun ReportsScreen(
                     Card(modifier = Modifier.fillMaxWidth()) {
                         Column(Modifier.padding(16.dp)) {
                             Text("Expense by Category", style = MaterialTheme.typography.titleMedium)
-                            Text("Food • ${CurrencyFormatter.format(91.0, "USD")}")
+                            Text("Food • ${CurrencyFormatter.format(91.0, currencyCode)}")
                         }
                     }
                 }

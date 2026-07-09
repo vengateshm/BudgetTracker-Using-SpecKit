@@ -48,7 +48,11 @@ fun SettingsScreen(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text("Dark Mode")
-                Switch(checked = state.darkThemeEnabled, onCheckedChange = viewModel::updateDarkTheme)
+                Switch(
+                    checked = state.darkThemeEnabled,
+                    onCheckedChange = viewModel::updateDarkTheme,
+                    modifier = Modifier.semantics { contentDescription = "Dark mode toggle" }
+                )
             }
         }
 

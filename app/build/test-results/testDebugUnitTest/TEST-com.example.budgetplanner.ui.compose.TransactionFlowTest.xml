@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.budgetplanner.ui.compose.TransactionFlowTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-07-09T19:40:08.926Z" hostname="VMURUGASAMY-MAC.local" time="8.419">
+  <properties/>
+  <testcase name="transactionFormCanBeCompletedAndSaved" classname="com.example.budgetplanner.ui.compose.TransactionFlowTest" time="8.418"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

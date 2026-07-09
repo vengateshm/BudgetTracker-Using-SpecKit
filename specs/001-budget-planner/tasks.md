@@ -126,7 +126,7 @@
 
 **Purpose**: Prepare the implementation for handoff and future extension.
 
-- [ ] T044 Review package organization and eliminate any avoidable duplication.
-- [ ] T045 Verify documentation matches the implemented architecture and flows.
-- [ ] T046 Confirm the app supports the required MVP features and remains aligned with the constitution.
-- [ ] T047 Prepare a concise handoff summary covering architecture, testing, and remaining follow-up opportunities.
+- [x] T044 Review package organization and eliminate any avoidable duplication.
+- [x] T045 Verify documentation matches the implemented architecture and flows.
+- [x] T046 Confirm the app supports the required MVP features and remains aligned with the constitution.
+- [x] T047 Prepare a concise handoff summary covering architecture, testing, and remaining follow-up opportunities.

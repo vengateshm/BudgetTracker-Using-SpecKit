@@ -81,7 +81,9 @@ class RoomTransactionRepositoryTest {
         )
 
         override fun observeBalance(): Flow<Double> = flowOf(
-            transactions.sumOf { entity -> if (entity.type == "INCOME") entity.amount else -entity.amount }
+            transactions.sumOf { entity ->
+                if (entity.type == "INCOME") entity.amount else -entity.amount
+            }
         )
     }
 }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.example.budgetplanner.domain.util.TransactionValidatorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-09T19:14:36.178Z" hostname="VMURUGASAMY-MAC.local" time="0.002">
+<testsuite name="com.example.budgetplanner.domain.util.TransactionValidatorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-07-09T19:40:08.692Z" hostname="VMURUGASAMY-MAC.local" time="0.002">
   <properties/>
   <testcase name="invalid transaction is rejected" classname="com.example.budgetplanner.domain.util.TransactionValidatorTest" time="0.002"/>
   <testcase name="valid transaction passes validation" classname="com.example.budgetplanner.domain.util.TransactionValidatorTest" time="0.0"/>

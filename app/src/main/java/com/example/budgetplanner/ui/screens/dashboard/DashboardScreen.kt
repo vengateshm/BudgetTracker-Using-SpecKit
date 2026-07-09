@@ -23,8 +23,10 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
+import com.example.budgetplanner.domain.util.CurrencyFormatter
 import com.example.budgetplanner.ui.navigation.Screen
 import com.example.budgetplanner.ui.viewmodel.DashboardViewModel
+import com.example.budgetplanner.ui.viewmodel.SettingsViewModel
 
 @Composable
 fun DashboardScreen(
@@ -32,6 +34,9 @@ fun DashboardScreen(
     viewModel: DashboardViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsState()
+    val settingsViewModel: SettingsViewModel = hiltViewModel()
+    val settingsState by settingsViewModel.uiState.collectAsState()
+    val currencyCode = settingsState.currencyCode.takeIf { it.isNotBlank() } ?: "USD"
 
     Column(
         modifier = Modifier
@@ -46,9 +51,9 @@ fun DashboardScreen(
             CircularProgressIndicator(modifier = Modifier.align(Alignment.CenterHorizontally))
         } else {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
-                SummaryCard(title = "Balance", value = "${state.balance}")
-                SummaryCard(title = "Income", value = "${state.incomeTotal}")
-                SummaryCard(title = "Expenses", value = "${state.expenseTotal}")
+                SummaryCard(title = "Balance", value = CurrencyFormatter.format(state.balance, currencyCode))
+                SummaryCard(title = "Income", value = CurrencyFormatter.format(state.incomeTotal, currencyCode))
+                SummaryCard(title = "Expenses", value = CurrencyFormatter.format(state.expenseTotal, currencyCode))
             }
 
             if (state.transactions.isEmpty()) {

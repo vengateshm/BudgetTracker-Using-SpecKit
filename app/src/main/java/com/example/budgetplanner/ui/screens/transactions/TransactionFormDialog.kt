@@ -17,7 +17,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.budgetplanner.domain.model.Transaction
 import com.example.budgetplanner.domain.model.TransactionType
-import java.text.DecimalFormat
 
 @Composable
 fun TransactionFormDialog(
@@ -25,15 +24,27 @@ fun TransactionFormDialog(
     onDismiss: () -> Unit,
     onSave: (Transaction) -> Unit
 ) {
+    val isEditing = transaction != null
     var title by remember(transaction?.id) { mutableStateOf(transaction?.title.orEmpty()) }
     var amount by remember(transaction?.id) { mutableStateOf(transaction?.amount?.toString().orEmpty()) }
     var category by remember(transaction?.id) { mutableStateOf(transaction?.category.orEmpty()) }
     var notes by remember(transaction?.id) { mutableStateOf(transaction?.notes.orEmpty()) }
     var type by remember(transaction?.id) { mutableStateOf(transaction?.type ?: TransactionType.EXPENSE) }
 
+    fun buildTransaction(): Transaction = Transaction(
+        id = transaction?.id ?: 0L,
+        title = title.trim(),
+        amount = amount.toDoubleOrNull() ?: 0.0,
+        type = type,
+        category = category.trim(),
+        date = transaction?.date ?: System.currentTimeMillis(),
+        notes = notes.takeIf { it.isNotBlank() },
+        createdAt = transaction?.createdAt ?: System.currentTimeMillis()
+    )
+
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (transaction == null) "Add Transaction" else "Edit Transaction") },
+        title = { Text(if (isEditing) "Edit Transaction" else "Add Transaction") },
         text = {
             Column {
                 OutlinedTextField(
@@ -60,29 +71,17 @@ fun TransactionFormDialog(
                     label = { Text("Notes") },
                     modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)
                 )
-                Button(onClick = {
-                    type = if (type == TransactionType.EXPENSE) TransactionType.INCOME else TransactionType.EXPENSE
-                }) {
+                Button(
+                    onClick = {
+                        type = if (type == TransactionType.EXPENSE) TransactionType.INCOME else TransactionType.EXPENSE
+                    }
+                ) {
                     Text("Type: ${type.name}")
                 }
             }
         },
         confirmButton = {
-            TextButton(onClick = {
-                val parsedAmount = amount.toDoubleOrNull() ?: 0.0
-                onSave(
-                    Transaction(
-                        id = transaction?.id ?: 0L,
-                        title = title.trim(),
-                        amount = parsedAmount,
-                        type = type,
-                        category = category.trim(),
-                        date = transaction?.date ?: System.currentTimeMillis(),
-                        notes = notes.takeIf { it.isNotBlank() },
-                        createdAt = transaction?.createdAt ?: System.currentTimeMillis()
-                    )
-                )
-            }) {
+            TextButton(onClick = { onSave(buildTransaction()) }) {
                 Text("Save")
             }
         },

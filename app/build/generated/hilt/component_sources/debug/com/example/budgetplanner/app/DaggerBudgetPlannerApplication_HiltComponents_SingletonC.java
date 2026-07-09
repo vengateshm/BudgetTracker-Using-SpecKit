@@ -407,30 +407,30 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
 
     @IdentifierNameString
     private static final class LazyClassKeyProvider {
+      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
+
       static String com_example_budgetplanner_ui_viewmodel_TransactionsViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionsViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
 
       static String com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel";
 
       static String com_example_budgetplanner_ui_viewmodel_DashboardViewModel = "com.example.budgetplanner.ui.viewmodel.DashboardViewModel";
 
-      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
-
-      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
+      @KeepFieldType
+      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
 
       @KeepFieldType
       TransactionsViewModel com_example_budgetplanner_ui_viewmodel_TransactionsViewModel2;
+
+      @KeepFieldType
+      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
 
       @KeepFieldType
       TransactionFormViewModel com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel2;
 
       @KeepFieldType
       DashboardViewModel com_example_budgetplanner_ui_viewmodel_DashboardViewModel2;
-
-      @KeepFieldType
-      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
-
-      @KeepFieldType
-      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
     }
   }
 
@@ -483,30 +483,30 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
 
     @IdentifierNameString
     private static final class LazyClassKeyProvider {
-      static String com_example_budgetplanner_ui_viewmodel_DashboardViewModel = "com.example.budgetplanner.ui.viewmodel.DashboardViewModel";
-
-      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
-
       static String com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel";
 
-      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
+      static String com_example_budgetplanner_ui_viewmodel_DashboardViewModel = "com.example.budgetplanner.ui.viewmodel.DashboardViewModel";
 
       static String com_example_budgetplanner_ui_viewmodel_TransactionsViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionsViewModel";
 
-      @KeepFieldType
-      DashboardViewModel com_example_budgetplanner_ui_viewmodel_DashboardViewModel2;
+      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
 
-      @KeepFieldType
-      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
+      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
 
       @KeepFieldType
       TransactionFormViewModel com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel2;
 
       @KeepFieldType
-      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
+      DashboardViewModel com_example_budgetplanner_ui_viewmodel_DashboardViewModel2;
 
       @KeepFieldType
       TransactionsViewModel com_example_budgetplanner_ui_viewmodel_TransactionsViewModel2;
+
+      @KeepFieldType
+      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
+
+      @KeepFieldType
+      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
     }
 
     private static final class SwitchingProvider<T> implements Provider<T> {
