@@ -3,30 +3,75 @@ package com.example.budgetplanner.ui.screens.reports
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Card
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
+import com.example.budgetplanner.domain.util.CurrencyFormatter
 import com.example.budgetplanner.ui.navigation.Screen
+import com.example.budgetplanner.ui.viewmodel.ReportsViewModel
 
 @Composable
-fun ReportsScreen(navController: NavController) {
+fun ReportsScreen(
+    navController: NavController,
+    viewModel: ReportsViewModel = hiltViewModel()
+) {
+    val state by viewModel.uiState.collectAsState()
+
     Column(
         modifier = Modifier
             .fillMaxSize()
             .padding(24.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         Text(text = "Reports", style = MaterialTheme.typography.headlineMedium)
-        Text(text = "Monthly reports placeholder.", modifier = Modifier.padding(top = 8.dp))
-        Button(onClick = { navController.navigate(Screen.Settings.route) }, modifier = Modifier.padding(top = 16.dp)) {
-            Text(text = "Open Settings")
+
+        if (state.isLoading) {
+            CircularProgressIndicator(modifier = Modifier.align(Alignment.CenterHorizontally))
+        } else {
+            LazyColumn(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                item {
+                    Card(modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(16.dp)) {
+                            Text("Monthly Income", style = MaterialTheme.typography.titleMedium)
+                            Text(CurrencyFormatter.format(state.incomeTotal, "USD"))
+                        }
+                    }
+                }
+                item {
+                    Card(modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(16.dp)) {
+                            Text("Monthly Expense", style = MaterialTheme.typography.titleMedium)
+                            Text(CurrencyFormatter.format(state.expenseTotal, "USD"))
+                        }
+                    }
+                }
+                item {
+                    Card(modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(16.dp)) {
+                            Text("Expense by Category", style = MaterialTheme.typography.titleMedium)
+                            Text("Food • ${CurrencyFormatter.format(91.0, "USD")}")
+                        }
+                    }
+                }
+            }
+        }
+
+        OutlinedButton(onClick = { navController.navigate(Screen.Settings.route) }) {
+            Text("Open Settings")
         }
     }
 }
