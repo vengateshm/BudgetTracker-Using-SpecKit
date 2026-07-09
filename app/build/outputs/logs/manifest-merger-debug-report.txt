@@ -1,0 +1,445 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:1:1-19:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8ef42d2a908c8d7dd81b910d180d91f7/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a1869b27fbf1cfdadaff6a388e88b10a/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bed9202a3bb2ec2dab038af90b920edf/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e13afdf346d086f16cf7be82754ae164/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3301ddb7b0470d59c3bee00993b55d79/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b724d333a4b8dda3e6c97bd69aa8fee1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9cb0b8470ac2f975a5e0f7a34f19373/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc1872e13fd8be323159d4e47e36d73/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4bf544b89291c87b1142423464229178/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3e8cdfb4a24acbda4daa3245c7226374/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e9cbc949fbe0a3ccfe552fa13d3a7ffb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba234c415cc549bba11b4358769f553a/transformed/jetified-hilt-navigation-compose-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.hilt:hilt-navigation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2f1ebf290b6a04d7ede3f8dcaa9b4e18/transformed/jetified-hilt-navigation-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7288090f1ba3bf0b8a7de1e2b8a36d03/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.navigation:navigation-common:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/edf8a3af174118f0d99947fd396afc35/transformed/navigation-common-2.7.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bfcb772a6bdf61c51373334e645bb898/transformed/navigation-runtime-2.7.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/997189c8d9e3b9041a60d463f09b4d11/transformed/navigation-common-ktx-2.7.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e6c54a6594e5b3abedd9331e34ad1eff/transformed/navigation-runtime-ktx-2.7.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/156a7c59903c8ba6e987ff2dd3b40ec3/transformed/jetified-navigation-compose-2.7.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/461cb0fe8bcbf116467d8617a29d2610/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7ad8e2dfb1863308cfcb0866216afa89/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b80447df8d3682756bc73dfc44454df4/transformed/jetified-material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d7a4ef12c3e762ac200925b7e8afc6ed/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/38d85e60729694a08b16f2a9dcf56b91/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4595706b1897a4b5361787e1e99606e0/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/649dbd2d2ffab13690fae9bb52fb4028/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/da8c85120bef78591217ecb69b6d9b8e/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0c0e5bdd7afb04a77ef8bd0fb5788ccb/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/beb6058ec271a51503e8c2e44538dc97/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7cbec1791105b05313c265e9c76632db/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b6d592891384c76bc42768a5d8c77170/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/07930b82e99590885125fcf93d6d9285/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4ebbde6f582246fea907b4480c52020d/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3d8c95f33a20ee71dc61c72549ba9ed9/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c0b9f4db579c240d818cf8355e121450/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/63924ed637ea6d9db77d3e67b3337b06/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69730931e791df22a3f89281d3abd831/transformed/jetified-activity-compose-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69e3a3a8b3791990e782e59531f6bb60/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/51dab2ab878bc8530aeae0595c4ab85c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b30c0514825c5124c417d88aebcf4e9a/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba0a7e35999bba32245d64f5ee338ef9/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9ec5a831466750508a7ce658bffb950/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/833c5d664892c463519161d76ab613d2/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a16ec6dc044ef3687166eafa0ba5381d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3edf81c9eed0e786262da68b5efe5fcb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/79e19063356badb87b2582cbaf52035b/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc8f0a82a3385d1a720a108396633f1/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6807df5b04c319cab153ca03a78ecf05/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0ef7e79c1f584f2a5c1c4cdf6624b35f/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3ec605dc6042f7cf3e48e607249bbf3c/transformed/jetified-lifecycle-runtime-compose-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d3d6eab72918ebace8c21d44f875b66d/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d8cc2fd72e4ff52c2b900b4a91e4f93a/transformed/jetified-lifecycle-viewmodel-compose-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a5892431cb1469b6f5fc4ff9eb61cbdd/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f80d1812cd6ae6a8523bfa35e1e0aacf/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6da0ac0905518d2731aa247ae4b2ae65/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d6d24a351a3af2bfa263d62b7ca615ab/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/816e4980bf7081a93b9ce8f40c009467/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2fdfa56c0e9b1901da5f6f22caf6c30b/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8f489dc253fbfc5848d496d7da6429f2/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/5ee2728bc3171dc5a839f61bb5ca0d80/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/01f1e1d380e35fe1bcd1be39bf03afb8/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c92e61b9ab3aeb96f41add7677f7dad1/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/9d529b7835a1ff2ae232612a6c87a359/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/1fc57b616d9e8e570e7c1932bf6f64fb/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3df03d83682c0f73f97e895b3efc17be/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/96adf153f3de027400b386fed18e72b1/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2c7f5941b73662875629e7027f276d22/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/57b79f9e21b3a6e392f0687aa0977a24/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d30a50bba57a425fc4f012379bc814fc/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/969e99e4e4bd6aedf79d6c3bb07c41c9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ac193cb8b5df51917e43a5ff56240d6d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a0b2ad276a5f3b87f9423fce7ec52fe7/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/413046235243c3e82447592fa8745be8/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4053332579dbf7793ca7a57d33ad5dd6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e2f7733254e13f97e33b94acf2a75bbb/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ca5f9af5d35a9e0b8bedbcd90e4b9988/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:1:11-69
+application
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:2:5-18:19
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:2:5-18:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8ef42d2a908c8d7dd81b910d180d91f7/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8ef42d2a908c8d7dd81b910d180d91f7/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a1869b27fbf1cfdadaff6a388e88b10a/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a1869b27fbf1cfdadaff6a388e88b10a/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2c7f5941b73662875629e7027f276d22/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2c7f5941b73662875629e7027f276d22/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:8:9-35
+	android:label
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:6:9-39
+	android:roundIcon
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:7:9-54
+	android:icon
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:5:9-43
+	android:allowBackup
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:9:9-51
+	android:name
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:3:9-53
+activity#com.example.budgetplanner.MainActivity
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:10:9-17:20
+	android:exported
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:12:13-36
+	android:name
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:11:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:13:13-16:29
+action#android.intent.action.MAIN
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:15:17-77
+	android:name
+		ADDED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml:15:27-74
+uses-sdk
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8ef42d2a908c8d7dd81b910d180d91f7/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8ef42d2a908c8d7dd81b910d180d91f7/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a1869b27fbf1cfdadaff6a388e88b10a/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a1869b27fbf1cfdadaff6a388e88b10a/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bed9202a3bb2ec2dab038af90b920edf/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bed9202a3bb2ec2dab038af90b920edf/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e13afdf346d086f16cf7be82754ae164/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e13afdf346d086f16cf7be82754ae164/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3301ddb7b0470d59c3bee00993b55d79/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3301ddb7b0470d59c3bee00993b55d79/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b724d333a4b8dda3e6c97bd69aa8fee1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b724d333a4b8dda3e6c97bd69aa8fee1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9cb0b8470ac2f975a5e0f7a34f19373/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9cb0b8470ac2f975a5e0f7a34f19373/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc1872e13fd8be323159d4e47e36d73/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc1872e13fd8be323159d4e47e36d73/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4bf544b89291c87b1142423464229178/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4bf544b89291c87b1142423464229178/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3e8cdfb4a24acbda4daa3245c7226374/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3e8cdfb4a24acbda4daa3245c7226374/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e9cbc949fbe0a3ccfe552fa13d3a7ffb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e9cbc949fbe0a3ccfe552fa13d3a7ffb/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.hilt:hilt-navigation-compose:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba234c415cc549bba11b4358769f553a/transformed/jetified-hilt-navigation-compose-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.hilt:hilt-navigation-compose:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba234c415cc549bba11b4358769f553a/transformed/jetified-hilt-navigation-compose-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.hilt:hilt-navigation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2f1ebf290b6a04d7ede3f8dcaa9b4e18/transformed/jetified-hilt-navigation-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.hilt:hilt-navigation:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2f1ebf290b6a04d7ede3f8dcaa9b4e18/transformed/jetified-hilt-navigation-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7288090f1ba3bf0b8a7de1e2b8a36d03/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7288090f1ba3bf0b8a7de1e2b8a36d03/transformed/jetified-hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [androidx.navigation:navigation-common:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/edf8a3af174118f0d99947fd396afc35/transformed/navigation-common-2.7.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/edf8a3af174118f0d99947fd396afc35/transformed/navigation-common-2.7.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bfcb772a6bdf61c51373334e645bb898/transformed/navigation-runtime-2.7.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/bfcb772a6bdf61c51373334e645bb898/transformed/navigation-runtime-2.7.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/997189c8d9e3b9041a60d463f09b4d11/transformed/navigation-common-ktx-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/997189c8d9e3b9041a60d463f09b4d11/transformed/navigation-common-ktx-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e6c54a6594e5b3abedd9331e34ad1eff/transformed/navigation-runtime-ktx-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e6c54a6594e5b3abedd9331e34ad1eff/transformed/navigation-runtime-ktx-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/156a7c59903c8ba6e987ff2dd3b40ec3/transformed/jetified-navigation-compose-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.4] /Users/vengateshm/.gradle/caches/9.4.1/transforms/156a7c59903c8ba6e987ff2dd3b40ec3/transformed/jetified-navigation-compose-2.7.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/461cb0fe8bcbf116467d8617a29d2610/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/461cb0fe8bcbf116467d8617a29d2610/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7ad8e2dfb1863308cfcb0866216afa89/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7ad8e2dfb1863308cfcb0866216afa89/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b80447df8d3682756bc73dfc44454df4/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b80447df8d3682756bc73dfc44454df4/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d7a4ef12c3e762ac200925b7e8afc6ed/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d7a4ef12c3e762ac200925b7e8afc6ed/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/38d85e60729694a08b16f2a9dcf56b91/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/38d85e60729694a08b16f2a9dcf56b91/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4595706b1897a4b5361787e1e99606e0/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4595706b1897a4b5361787e1e99606e0/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/649dbd2d2ffab13690fae9bb52fb4028/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/649dbd2d2ffab13690fae9bb52fb4028/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/da8c85120bef78591217ecb69b6d9b8e/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/da8c85120bef78591217ecb69b6d9b8e/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0c0e5bdd7afb04a77ef8bd0fb5788ccb/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0c0e5bdd7afb04a77ef8bd0fb5788ccb/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/beb6058ec271a51503e8c2e44538dc97/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/beb6058ec271a51503e8c2e44538dc97/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7cbec1791105b05313c265e9c76632db/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/7cbec1791105b05313c265e9c76632db/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b6d592891384c76bc42768a5d8c77170/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b6d592891384c76bc42768a5d8c77170/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/07930b82e99590885125fcf93d6d9285/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/07930b82e99590885125fcf93d6d9285/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4ebbde6f582246fea907b4480c52020d/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4ebbde6f582246fea907b4480c52020d/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3d8c95f33a20ee71dc61c72549ba9ed9/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3d8c95f33a20ee71dc61c72549ba9ed9/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c0b9f4db579c240d818cf8355e121450/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c0b9f4db579c240d818cf8355e121450/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/63924ed637ea6d9db77d3e67b3337b06/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/63924ed637ea6d9db77d3e67b3337b06/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69730931e791df22a3f89281d3abd831/transformed/jetified-activity-compose-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69730931e791df22a3f89281d3abd831/transformed/jetified-activity-compose-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69e3a3a8b3791990e782e59531f6bb60/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/69e3a3a8b3791990e782e59531f6bb60/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/51dab2ab878bc8530aeae0595c4ab85c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/51dab2ab878bc8530aeae0595c4ab85c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b30c0514825c5124c417d88aebcf4e9a/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/b30c0514825c5124c417d88aebcf4e9a/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba0a7e35999bba32245d64f5ee338ef9/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ba0a7e35999bba32245d64f5ee338ef9/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9ec5a831466750508a7ce658bffb950/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f9ec5a831466750508a7ce658bffb950/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/833c5d664892c463519161d76ab613d2/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/833c5d664892c463519161d76ab613d2/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a16ec6dc044ef3687166eafa0ba5381d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a16ec6dc044ef3687166eafa0ba5381d/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3edf81c9eed0e786262da68b5efe5fcb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3edf81c9eed0e786262da68b5efe5fcb/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/79e19063356badb87b2582cbaf52035b/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/79e19063356badb87b2582cbaf52035b/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc8f0a82a3385d1a720a108396633f1/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3cc8f0a82a3385d1a720a108396633f1/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6807df5b04c319cab153ca03a78ecf05/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6807df5b04c319cab153ca03a78ecf05/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0ef7e79c1f584f2a5c1c4cdf6624b35f/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0ef7e79c1f584f2a5c1c4cdf6624b35f/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3ec605dc6042f7cf3e48e607249bbf3c/transformed/jetified-lifecycle-runtime-compose-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3ec605dc6042f7cf3e48e607249bbf3c/transformed/jetified-lifecycle-runtime-compose-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d3d6eab72918ebace8c21d44f875b66d/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d3d6eab72918ebace8c21d44f875b66d/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d8cc2fd72e4ff52c2b900b4a91e4f93a/transformed/jetified-lifecycle-viewmodel-compose-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d8cc2fd72e4ff52c2b900b4a91e4f93a/transformed/jetified-lifecycle-viewmodel-compose-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a5892431cb1469b6f5fc4ff9eb61cbdd/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a5892431cb1469b6f5fc4ff9eb61cbdd/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f80d1812cd6ae6a8523bfa35e1e0aacf/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/f80d1812cd6ae6a8523bfa35e1e0aacf/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6da0ac0905518d2731aa247ae4b2ae65/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6da0ac0905518d2731aa247ae4b2ae65/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d6d24a351a3af2bfa263d62b7ca615ab/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d6d24a351a3af2bfa263d62b7ca615ab/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/816e4980bf7081a93b9ce8f40c009467/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/816e4980bf7081a93b9ce8f40c009467/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2fdfa56c0e9b1901da5f6f22caf6c30b/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2fdfa56c0e9b1901da5f6f22caf6c30b/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8f489dc253fbfc5848d496d7da6429f2/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/8f489dc253fbfc5848d496d7da6429f2/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/5ee2728bc3171dc5a839f61bb5ca0d80/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/5ee2728bc3171dc5a839f61bb5ca0d80/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/01f1e1d380e35fe1bcd1be39bf03afb8/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/01f1e1d380e35fe1bcd1be39bf03afb8/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c92e61b9ab3aeb96f41add7677f7dad1/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/c92e61b9ab3aeb96f41add7677f7dad1/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/9d529b7835a1ff2ae232612a6c87a359/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/9d529b7835a1ff2ae232612a6c87a359/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/1fc57b616d9e8e570e7c1932bf6f64fb/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/1fc57b616d9e8e570e7c1932bf6f64fb/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3df03d83682c0f73f97e895b3efc17be/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3df03d83682c0f73f97e895b3efc17be/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/96adf153f3de027400b386fed18e72b1/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/96adf153f3de027400b386fed18e72b1/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2c7f5941b73662875629e7027f276d22/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/2c7f5941b73662875629e7027f276d22/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/57b79f9e21b3a6e392f0687aa0977a24/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/57b79f9e21b3a6e392f0687aa0977a24/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d30a50bba57a425fc4f012379bc814fc/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d30a50bba57a425fc4f012379bc814fc/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/969e99e4e4bd6aedf79d6c3bb07c41c9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/969e99e4e4bd6aedf79d6c3bb07c41c9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ac193cb8b5df51917e43a5ff56240d6d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ac193cb8b5df51917e43a5ff56240d6d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a0b2ad276a5f3b87f9423fce7ec52fe7/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/a0b2ad276a5f3b87f9423fce7ec52fe7/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/413046235243c3e82447592fa8745be8/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/413046235243c3e82447592fa8745be8/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4053332579dbf7793ca7a57d33ad5dd6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4053332579dbf7793ca7a57d33ad5dd6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e2f7733254e13f97e33b94acf2a75bbb/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/e2f7733254e13f97e33b94acf2a75bbb/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ca5f9af5d35a9e0b8bedbcd90e4b9988/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/ca5f9af5d35a9e0b8bedbcd90e4b9988/transformed/jetified-dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/vengateshm/AndroidStudioProjects/BudgetPlanner/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/fd056ffe3073da058c74a246d4361b59/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/868a11f797029229fa51cbfedf92b9cf/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/6b6b616b4f877e47dc8671b6dece1a83/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/vengateshm/.gradle/caches/9.4.1/transforms/3f5bd5c09b1b037827b2678a84a26fe6/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /Users/vengateshm/.gradle/caches/9.4.1/transforms/4e1620566b52446faa8df74cc75ce902/transformed/jetified-ui-test-manifest-1.6.5/AndroidManifest.xml:24:13-63
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.budgetplanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.budgetplanner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/88dd74a20ef5fb12e149f9f40f5dc640/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vengateshm/.gradle/caches/9.4.1/transforms/d905470710ee519b8a5e25f58b7d688d/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vengateshm/.gradle/caches/9.4.1/transforms/0a753a0803c7767e2130208be0563687/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
