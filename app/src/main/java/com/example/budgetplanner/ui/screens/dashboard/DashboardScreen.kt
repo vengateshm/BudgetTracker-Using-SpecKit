@@ -2,31 +2,86 @@ package com.example.budgetplanner.ui.screens.dashboard
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.example.budgetplanner.ui.navigation.Screen
+import com.example.budgetplanner.ui.viewmodel.DashboardViewModel
 
 @Composable
-fun DashboardScreen(navController: NavController) {
+fun DashboardScreen(
+    navController: NavController,
+    viewModel: DashboardViewModel = hiltViewModel()
+) {
+    val state by viewModel.uiState.collectAsState()
+
     Column(
         modifier = Modifier
             .fillMaxSize()
             .padding(24.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
+        verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         Text(text = "Dashboard", style = MaterialTheme.typography.headlineMedium)
-        Text(text = "Balance summary will appear here.", modifier = Modifier.padding(top = 8.dp))
-        Button(onClick = { navController.navigate(Screen.Transactions.route) }, modifier = Modifier.padding(top = 16.dp)) {
-            Text(text = "View Transactions")
+
+        if (state.isLoading) {
+            CircularProgressIndicator(modifier = Modifier.align(Alignment.CenterHorizontally))
+        } else {
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), modifier = Modifier.fillMaxWidth()) {
+                SummaryCard(title = "Balance", value = "${state.balance}")
+                SummaryCard(title = "Income", value = "${state.incomeTotal}")
+                SummaryCard(title = "Expenses", value = "${state.expenseTotal}")
+            }
+
+            if (state.transactions.isEmpty()) {
+                Card(modifier = Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(16.dp)) {
+                        Text("No transactions yet")
+                        Text("Add your first transaction to see updates here.")
+                    }
+                }
+            } else {
+                LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(state.transactions.take(5)) { transaction ->
+                        Card(modifier = Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(16.dp)) {
+                                Text(transaction.title, style = MaterialTheme.typography.titleMedium)
+                                Text("${transaction.type.name} • ${transaction.category}")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        OutlinedButton(onClick = { navController.navigate(Screen.Transactions.route) }) {
+            Text("View Transactions")
+        }
+    }
+}
+
+@Composable
+private fun SummaryCard(title: String, value: String) {
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            Text(value, style = MaterialTheme.typography.headlineSmall)
         }
     }
 }
