@@ -61,4 +61,4 @@ A feature is complete only when all of the following are true:
 ## Governance
 This constitution supersedes conflicting practices in the repository. Amendments require a documented proposal, maintainer review, and a pull request that explains the change and any migration impact. Major changes to architecture, data flow, or testing expectations MUST include a migration plan when behavior or developer workflow changes. Compliance review MUST confirm that proposed work aligns with these principles before merge.
 
-**Version**: 1.1.0 | **Ratified**: TODO(RATIFICATION_DATE): adoption date to be confirmed by maintainers | **Last Amended**: 2026-07-09
+**Version**: 1.1.0 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
