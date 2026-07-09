@@ -3,6 +3,11 @@ package com.example.budgetplanner.app;
 import com.example.budgetplanner.MainActivity_GeneratedInjector;
 import com.example.budgetplanner.di.AppModule;
 import com.example.budgetplanner.di.DatabaseModule;
+import com.example.budgetplanner.ui.viewmodel.DashboardViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.ReportsViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.SettingsViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.TransactionsViewModel_HiltModules;
 import dagger.Binds;
 import dagger.Component;
 import dagger.Module;
@@ -157,8 +162,13 @@ public final class BudgetPlannerApplication_HiltComponents {
       modules = {
           ActivityCBuilderModule.class,
           ViewModelCBuilderModule.class,
+          DashboardViewModel_HiltModules.KeyModule.class,
           HiltWrapper_ActivityRetainedComponentManager_LifecycleModule.class,
-          HiltWrapper_SavedStateHandleModule.class
+          HiltWrapper_SavedStateHandleModule.class,
+          ReportsViewModel_HiltModules.KeyModule.class,
+          SettingsViewModel_HiltModules.KeyModule.class,
+          TransactionFormViewModel_HiltModules.KeyModule.class,
+          TransactionsViewModel_HiltModules.KeyModule.class
       }
   )
   @ActivityRetainedScoped
@@ -193,7 +203,14 @@ public final class BudgetPlannerApplication_HiltComponents {
   }
 
   @Subcomponent(
-      modules = HiltWrapper_HiltViewModelFactory_ViewModelModule.class
+      modules = {
+          DashboardViewModel_HiltModules.BindsModule.class,
+          HiltWrapper_HiltViewModelFactory_ViewModelModule.class,
+          ReportsViewModel_HiltModules.BindsModule.class,
+          SettingsViewModel_HiltModules.BindsModule.class,
+          TransactionFormViewModel_HiltModules.BindsModule.class,
+          TransactionsViewModel_HiltModules.BindsModule.class
+      }
   )
   @ViewModelScoped
   public abstract static class ViewModelC implements ViewModelComponent,

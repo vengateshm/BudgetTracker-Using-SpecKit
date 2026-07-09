@@ -7,6 +7,26 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.SavedStateHandle;
 import androidx.lifecycle.ViewModel;
 import com.example.budgetplanner.MainActivity;
+import com.example.budgetplanner.data.local.dao.AppSettingsDao;
+import com.example.budgetplanner.data.local.dao.TransactionDao;
+import com.example.budgetplanner.data.local.database.BudgetPlannerDatabase;
+import com.example.budgetplanner.data.repository.SettingsRepository;
+import com.example.budgetplanner.data.repository.TransactionRepository;
+import com.example.budgetplanner.di.DatabaseModule_ProvideAppSettingsDaoFactory;
+import com.example.budgetplanner.di.DatabaseModule_ProvideDatabaseFactory;
+import com.example.budgetplanner.di.DatabaseModule_ProvideSettingsRepositoryFactory;
+import com.example.budgetplanner.di.DatabaseModule_ProvideTransactionDaoFactory;
+import com.example.budgetplanner.di.DatabaseModule_ProvideTransactionRepositoryFactory;
+import com.example.budgetplanner.ui.viewmodel.DashboardViewModel;
+import com.example.budgetplanner.ui.viewmodel.DashboardViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.ReportsViewModel;
+import com.example.budgetplanner.ui.viewmodel.ReportsViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.SettingsViewModel;
+import com.example.budgetplanner.ui.viewmodel.SettingsViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel;
+import com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel_HiltModules;
+import com.example.budgetplanner.ui.viewmodel.TransactionsViewModel;
+import com.example.budgetplanner.ui.viewmodel.TransactionsViewModel_HiltModules;
 import dagger.hilt.android.ActivityRetainedLifecycle;
 import dagger.hilt.android.ViewModelLifecycle;
 import dagger.hilt.android.internal.builders.ActivityComponentBuilder;
@@ -21,14 +41,19 @@ import dagger.hilt.android.internal.lifecycle.DefaultViewModelFactories_Internal
 import dagger.hilt.android.internal.managers.ActivityRetainedComponentManager_LifecycleModule_ProvideActivityRetainedLifecycleFactory;
 import dagger.hilt.android.internal.managers.SavedStateHandleHolder;
 import dagger.hilt.android.internal.modules.ApplicationContextModule;
+import dagger.hilt.android.internal.modules.ApplicationContextModule_ProvideContextFactory;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.DoubleCheck;
+import dagger.internal.IdentifierNameString;
+import dagger.internal.KeepFieldType;
+import dagger.internal.LazyClassKeyMap;
+import dagger.internal.MapBuilder;
 import dagger.internal.Preconditions;
+import dagger.internal.Provider;
 import java.util.Collections;
 import java.util.Map;
 import java.util.Set;
 import javax.annotation.processing.Generated;
-import javax.inject.Provider;
 
 @DaggerGenerated
 @Generated(
@@ -50,25 +75,20 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
     return new Builder();
   }
 
-  public static BudgetPlannerApplication_HiltComponents.SingletonC create() {
-    return new Builder().build();
-  }
-
   public static final class Builder {
+    private ApplicationContextModule applicationContextModule;
+
     private Builder() {
     }
 
-    /**
-     * @deprecated This module is declared, but an instance is not used in the component. This method is a no-op. For more, see https://dagger.dev/unused-modules.
-     */
-    @Deprecated
     public Builder applicationContextModule(ApplicationContextModule applicationContextModule) {
-      Preconditions.checkNotNull(applicationContextModule);
+      this.applicationContextModule = Preconditions.checkNotNull(applicationContextModule);
       return this;
     }
 
     public BudgetPlannerApplication_HiltComponents.SingletonC build() {
-      return new SingletonCImpl();
+      Preconditions.checkBuilderRequirement(applicationContextModule, ApplicationContextModule.class);
+      return new SingletonCImpl(applicationContextModule);
     }
   }
 
@@ -362,12 +382,12 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
 
     @Override
     public DefaultViewModelFactories.InternalFactoryFactory getHiltInternalFactoryFactory() {
-      return DefaultViewModelFactories_InternalFactoryFactory_Factory.newInstance(Collections.<Class<?>, Boolean>emptyMap(), new ViewModelCBuilder(singletonCImpl, activityRetainedCImpl));
+      return DefaultViewModelFactories_InternalFactoryFactory_Factory.newInstance(getViewModelKeys(), new ViewModelCBuilder(singletonCImpl, activityRetainedCImpl));
     }
 
     @Override
     public Map<Class<?>, Boolean> getViewModelKeys() {
-      return Collections.<Class<?>, Boolean>emptyMap();
+      return LazyClassKeyMap.<Boolean>of(MapBuilder.<String, Boolean>newMapBuilder(5).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_DashboardViewModel, DashboardViewModel_HiltModules.KeyModule.provide()).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_ReportsViewModel, ReportsViewModel_HiltModules.KeyModule.provide()).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_SettingsViewModel, SettingsViewModel_HiltModules.KeyModule.provide()).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel, TransactionFormViewModel_HiltModules.KeyModule.provide()).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_TransactionsViewModel, TransactionsViewModel_HiltModules.KeyModule.provide()).build());
     }
 
     @Override
@@ -384,6 +404,34 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
     public ViewComponentBuilder viewComponentBuilder() {
       return new ViewCBuilder(singletonCImpl, activityRetainedCImpl, activityCImpl);
     }
+
+    @IdentifierNameString
+    private static final class LazyClassKeyProvider {
+      static String com_example_budgetplanner_ui_viewmodel_TransactionsViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionsViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_DashboardViewModel = "com.example.budgetplanner.ui.viewmodel.DashboardViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
+
+      @KeepFieldType
+      TransactionsViewModel com_example_budgetplanner_ui_viewmodel_TransactionsViewModel2;
+
+      @KeepFieldType
+      TransactionFormViewModel com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel2;
+
+      @KeepFieldType
+      DashboardViewModel com_example_budgetplanner_ui_viewmodel_DashboardViewModel2;
+
+      @KeepFieldType
+      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
+
+      @KeepFieldType
+      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
+    }
   }
 
   private static final class ViewModelCImpl extends BudgetPlannerApplication_HiltComponents.ViewModelC {
@@ -393,23 +441,113 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
 
     private final ViewModelCImpl viewModelCImpl = this;
 
+    private Provider<DashboardViewModel> dashboardViewModelProvider;
+
+    private Provider<ReportsViewModel> reportsViewModelProvider;
+
+    private Provider<SettingsViewModel> settingsViewModelProvider;
+
+    private Provider<TransactionFormViewModel> transactionFormViewModelProvider;
+
+    private Provider<TransactionsViewModel> transactionsViewModelProvider;
+
     private ViewModelCImpl(SingletonCImpl singletonCImpl,
         ActivityRetainedCImpl activityRetainedCImpl, SavedStateHandle savedStateHandleParam,
         ViewModelLifecycle viewModelLifecycleParam) {
       this.singletonCImpl = singletonCImpl;
       this.activityRetainedCImpl = activityRetainedCImpl;
 
+      initialize(savedStateHandleParam, viewModelLifecycleParam);
 
     }
 
+    @SuppressWarnings("unchecked")
+    private void initialize(final SavedStateHandle savedStateHandleParam,
+        final ViewModelLifecycle viewModelLifecycleParam) {
+      this.dashboardViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 0);
+      this.reportsViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 1);
+      this.settingsViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 2);
+      this.transactionFormViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 3);
+      this.transactionsViewModelProvider = new SwitchingProvider<>(singletonCImpl, activityRetainedCImpl, viewModelCImpl, 4);
+    }
+
     @Override
-    public Map<Class<?>, Provider<ViewModel>> getHiltViewModelMap() {
-      return Collections.<Class<?>, Provider<ViewModel>>emptyMap();
+    public Map<Class<?>, javax.inject.Provider<ViewModel>> getHiltViewModelMap() {
+      return LazyClassKeyMap.<javax.inject.Provider<ViewModel>>of(MapBuilder.<String, javax.inject.Provider<ViewModel>>newMapBuilder(5).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_DashboardViewModel, ((Provider) dashboardViewModelProvider)).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_ReportsViewModel, ((Provider) reportsViewModelProvider)).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_SettingsViewModel, ((Provider) settingsViewModelProvider)).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel, ((Provider) transactionFormViewModelProvider)).put(LazyClassKeyProvider.com_example_budgetplanner_ui_viewmodel_TransactionsViewModel, ((Provider) transactionsViewModelProvider)).build());
     }
 
     @Override
     public Map<Class<?>, Object> getHiltViewModelAssistedMap() {
       return Collections.<Class<?>, Object>emptyMap();
+    }
+
+    @IdentifierNameString
+    private static final class LazyClassKeyProvider {
+      static String com_example_budgetplanner_ui_viewmodel_DashboardViewModel = "com.example.budgetplanner.ui.viewmodel.DashboardViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_SettingsViewModel = "com.example.budgetplanner.ui.viewmodel.SettingsViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_ReportsViewModel = "com.example.budgetplanner.ui.viewmodel.ReportsViewModel";
+
+      static String com_example_budgetplanner_ui_viewmodel_TransactionsViewModel = "com.example.budgetplanner.ui.viewmodel.TransactionsViewModel";
+
+      @KeepFieldType
+      DashboardViewModel com_example_budgetplanner_ui_viewmodel_DashboardViewModel2;
+
+      @KeepFieldType
+      SettingsViewModel com_example_budgetplanner_ui_viewmodel_SettingsViewModel2;
+
+      @KeepFieldType
+      TransactionFormViewModel com_example_budgetplanner_ui_viewmodel_TransactionFormViewModel2;
+
+      @KeepFieldType
+      ReportsViewModel com_example_budgetplanner_ui_viewmodel_ReportsViewModel2;
+
+      @KeepFieldType
+      TransactionsViewModel com_example_budgetplanner_ui_viewmodel_TransactionsViewModel2;
+    }
+
+    private static final class SwitchingProvider<T> implements Provider<T> {
+      private final SingletonCImpl singletonCImpl;
+
+      private final ActivityRetainedCImpl activityRetainedCImpl;
+
+      private final ViewModelCImpl viewModelCImpl;
+
+      private final int id;
+
+      SwitchingProvider(SingletonCImpl singletonCImpl, ActivityRetainedCImpl activityRetainedCImpl,
+          ViewModelCImpl viewModelCImpl, int id) {
+        this.singletonCImpl = singletonCImpl;
+        this.activityRetainedCImpl = activityRetainedCImpl;
+        this.viewModelCImpl = viewModelCImpl;
+        this.id = id;
+      }
+
+      @SuppressWarnings("unchecked")
+      @Override
+      public T get() {
+        switch (id) {
+          case 0: // com.example.budgetplanner.ui.viewmodel.DashboardViewModel 
+          return (T) new DashboardViewModel(singletonCImpl.transactionRepository());
+
+          case 1: // com.example.budgetplanner.ui.viewmodel.ReportsViewModel 
+          return (T) new ReportsViewModel(singletonCImpl.transactionRepository());
+
+          case 2: // com.example.budgetplanner.ui.viewmodel.SettingsViewModel 
+          return (T) new SettingsViewModel(singletonCImpl.settingsRepository());
+
+          case 3: // com.example.budgetplanner.ui.viewmodel.TransactionFormViewModel 
+          return (T) new TransactionFormViewModel(singletonCImpl.transactionRepository());
+
+          case 4: // com.example.budgetplanner.ui.viewmodel.TransactionsViewModel 
+          return (T) new TransactionsViewModel(singletonCImpl.transactionRepository());
+
+          default: throw new AssertionError(id);
+        }
+      }
     }
   }
 
@@ -418,7 +556,7 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
 
     private final ActivityRetainedCImpl activityRetainedCImpl = this;
 
-    private dagger.internal.Provider<ActivityRetainedLifecycle> provideActivityRetainedLifecycleProvider;
+    private Provider<ActivityRetainedLifecycle> provideActivityRetainedLifecycleProvider;
 
     private ActivityRetainedCImpl(SingletonCImpl singletonCImpl,
         SavedStateHandleHolder savedStateHandleHolderParam) {
@@ -443,7 +581,7 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
       return provideActivityRetainedLifecycleProvider.get();
     }
 
-    private static final class SwitchingProvider<T> implements dagger.internal.Provider<T> {
+    private static final class SwitchingProvider<T> implements Provider<T> {
       private final SingletonCImpl singletonCImpl;
 
       private final ActivityRetainedCImpl activityRetainedCImpl;
@@ -483,11 +621,37 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
   }
 
   private static final class SingletonCImpl extends BudgetPlannerApplication_HiltComponents.SingletonC {
+    private final ApplicationContextModule applicationContextModule;
+
     private final SingletonCImpl singletonCImpl = this;
 
-    private SingletonCImpl() {
+    private Provider<BudgetPlannerDatabase> provideDatabaseProvider;
 
+    private SingletonCImpl(ApplicationContextModule applicationContextModuleParam) {
+      this.applicationContextModule = applicationContextModuleParam;
+      initialize(applicationContextModuleParam);
 
+    }
+
+    private TransactionDao transactionDao() {
+      return DatabaseModule_ProvideTransactionDaoFactory.provideTransactionDao(provideDatabaseProvider.get());
+    }
+
+    private TransactionRepository transactionRepository() {
+      return DatabaseModule_ProvideTransactionRepositoryFactory.provideTransactionRepository(transactionDao());
+    }
+
+    private AppSettingsDao appSettingsDao() {
+      return DatabaseModule_ProvideAppSettingsDaoFactory.provideAppSettingsDao(provideDatabaseProvider.get());
+    }
+
+    private SettingsRepository settingsRepository() {
+      return DatabaseModule_ProvideSettingsRepositoryFactory.provideSettingsRepository(appSettingsDao());
+    }
+
+    @SuppressWarnings("unchecked")
+    private void initialize(final ApplicationContextModule applicationContextModuleParam) {
+      this.provideDatabaseProvider = DoubleCheck.provider(new SwitchingProvider<BudgetPlannerDatabase>(singletonCImpl, 0));
     }
 
     @Override
@@ -507,6 +671,28 @@ public final class DaggerBudgetPlannerApplication_HiltComponents_SingletonC {
     @Override
     public ServiceComponentBuilder serviceComponentBuilder() {
       return new ServiceCBuilder(singletonCImpl);
+    }
+
+    private static final class SwitchingProvider<T> implements Provider<T> {
+      private final SingletonCImpl singletonCImpl;
+
+      private final int id;
+
+      SwitchingProvider(SingletonCImpl singletonCImpl, int id) {
+        this.singletonCImpl = singletonCImpl;
+        this.id = id;
+      }
+
+      @SuppressWarnings("unchecked")
+      @Override
+      public T get() {
+        switch (id) {
+          case 0: // com.example.budgetplanner.data.local.database.BudgetPlannerDatabase 
+          return (T) DatabaseModule_ProvideDatabaseFactory.provideDatabase(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
+
+          default: throw new AssertionError(id);
+        }
+      }
     }
   }
 }
